@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EJ Aguiba | Portfolio</title>
+  <style>
+    :root{--paper:#e6d6bf;--accent:#5a3b2e;--text:#000}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:var(--text)}
+    body{
+      background:linear-gradient(180deg, rgba(0,0,0,0.02) 0%, rgba(255,255,255,0.02) 100%), repeating-linear-gradient(45deg, rgba(0,0,0,0.02) 0 1px, transparent 1px 6px), var(--paper);
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      padding:2rem;
+    }
+    .page{max-width:980px;margin:0 auto;background:transparent;padding:2rem;border-radius:14px}
+    header{display:flex;gap:1.25rem;align-items:center}
+    .avatar{width:160px;height:160px;border-radius:8px;object-fit:cover;background:#f2efe9;border:6px solid rgba(0,0,0,0.06)}
+    h1{margin:0;font-size:2rem;letter-spacing:0.6px}
+    h2{margin:0;font-size:1.05rem;color:var(--accent)}
+    .tagline{margin-top:6px;color:#222;font-weight:600}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:2rem;margin-top:1.5rem}
+    .card{background:rgba(255,255,255,0.0);padding:1rem;border-radius:8px}
+    .section{margin-bottom:1rem}
+    ul{margin:0;padding-left:1rem}
+    a{color:var(--accent);text-decoration:underline}
+    .projects a{display:block;margin-bottom:6px}
+    .tools small{display:block;color:#333}
+    .right{border-left:1px dashed rgba(0,0,0,0.08);padding-left:1.25rem}
+    .socials a{display:block;margin-bottom:6px}
+    footer{margin-top:2rem;color:#222}
+    .photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+    .photo-grid img{width:100%;border-radius:8px;object-fit:cover;border:3px solid rgba(0,0,0,0.1);cursor:pointer;transition:transform .2s}
+    .photo-grid img:hover{transform:scale(1.03)}
+
+    /* Lightbox */
+    .lightbox{display:none;position:fixed;z-index:999;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);justify-content:center;align-items:center}
+    .lightbox img{max-width:90%;max-height:90%;border-radius:10px}
+    .lightbox.active{display:flex}
+
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.avatar{width:120px;height:120px}}
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img class="avatar" src="profile.jpg" alt="Profile picture">
+      <div>
+        <h1>HI — I&#39;m EJ Aguiba | BORGE</h1>
+        <h2>MIXING ENGINEER | MOBILE FILMMAKER | EDITOR</h2>
+        <div class="tagline">I create music, music videos, and edit photos. I specialize in mixing & mastering plus video production — blending creativity and technical precision.</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+        <section class="section">
+          <h3>About me</h3>
+          <p>Passionate about creating music, music videos, and editing photos. I specialize in mixing/mastering tracks and handle video production & editing. My work combines creativity and technical precision to bring stories to life through sound and visuals.</p>
+        </section>
+
+        <section class="section skills">
+          <h3>Skills & Tools</h3>
+          <div class="tools">
+            <strong>Mixing Engineering</strong>
+            <small>MAONO AU-AM200-S1, FL Studio, Waves plugins</small>
+            <strong>Video Editor</strong>
+            <small>Filmora 12, Adobe Premiere, CapCut — Nikon D300 & iPhone 15 with special tools</small>
+          </div>
+        </section>
+
+        <section class="section projects">
+          <h3>Projects & Work</h3>
+          <p><strong>My Music (audio/video)</strong></p>
+          <a href="https://youtu.be/E0YGMJo4wKQ?si=OXjjufogmygR-ewo" target="_blank">EPORT</a>
+          <a href="https://youtu.be/jhLNSkVrQWs?si=zncw63h5wRMsnwmN" target="_blank">PAANO BA</a>
+          <a href="https://youtu.be/IUyWbDPmW2M?si=KBY65tMDabEPkZ8j" target="_blank">HILOM</a>
+          <a href="https://youtu.be/vMbSd4-Zfus?si=hwhWYLINpvGIBKgE" target="_blank">KAHIT GANYAN KA</a>
+
+          <p style="margin-top:.75rem"><strong>Directed & Edited by Me</strong></p>
+          <a href="https://youtu.be/fUcTEbwCm9I?si=7FwETowsr0VW9mfR" target="_blank">NANGHIHIYANG</a>
+          <a href="https://youtu.be/jhLNSkVrQWs?si=Y0vfpubEPwRnubSo" target="_blank">PAANO BA — (Director / Editor)</a>
+          <a href="https://youtu.be/9lwl7icwAqc?si=PXV_04g96azjVTw7" target="_blank">NATATANGING KAPATIRAN</a>
+        </section>
+
+        <section class="section contact">
+          <h3>Work with me</h3>
+          <p>If you want to collaborate, book a session, or discuss a project — reach out:</p>
+          <div class="socials">
+            <a href="mailto:ERWINJOHNAGUIBA@GMAIL.COM">Email: ERWINJOHNAGUIBA@GMAIL.COM</a>
+            <a href="#">Facebook: EJ AGUIBA</a>
+          </div>
+        </section>
+      </main>
+
+      <aside class="card right">
+        <section class="section">
+          <h3>Studio Photos</h3>
+          <div class="photo-grid">
+            <img src="studio1.jpg" alt="Studio Photo 1" onclick="openLightbox(this.src)">
+            <img src="studio2.jpg" alt="Studio Photo 2" onclick="openLightbox(this.src)">
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Live Performances</h3>
+          <div class="photo-grid">
+            <img src="performance1.jpg" alt="Performance 1" onclick="openLightbox(this.src)">
+            <img src="performance2.jpg" alt="Performance 2" onclick="openLightbox(this.src)">
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Microphone / Gear</h3>
+          <p>Microphone used: MAONO AU-AM200-S1</p>
+          <img src="mic.jpg" alt="Microphone" style="width:100%;border-radius:8px;margin-top:8px;border:3px solid rgba(0,0,0,0.1)" onclick="openLightbox(this.src)">
+        </section>
+
+        <section class="section">
+          <h3>Quick Links</h3>
+          <a href="#projects">Jump to Projects</a>
+          <a href="#contact">Contact</a>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <small>Made by EJ Aguiba | BORGE — feel free to ask for layout, color, or wording changes.</small>
+    </footer>
+  </div>
+
+  <!-- Lightbox element -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img src="" alt="Expanded view">
+  </div>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = lightbox.querySelector('img');
+
+    function openLightbox(src){
+      lightboxImg.src = src;
+      lightbox.classList.add('active');
+    }
+
+    function closeLightbox(){
+      lightbox.classList.remove('active');
+    }
+  </script>
+</body>
+</html>
